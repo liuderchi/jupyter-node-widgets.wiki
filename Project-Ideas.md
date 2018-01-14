@@ -8,7 +8,7 @@ Make this works for nodejs env with [`jupyter-nodejs`][jupyter-nodejs]
 ## Inspiration
 
 jupyter notebook is a great tool for python students and devs to implement their ideas.
-Ipywidget is a plus for data scientist.
+Ipywidget is a sweet for data scientist.
 
 It would be cool to make this happens with [`jupyter-nodejs`][jupyter-nodejs].
 Besides those interactive UI essentially is controlled by JS. Why not expand [`ipywidgets`][ipywidgets]?
