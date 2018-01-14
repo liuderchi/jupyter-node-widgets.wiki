@@ -1,1 +1,3 @@
-Welcome to the jupyter-node-widgets wiki!
+## TOC
+
+- [Project Ideas](https://github.com/liuderchi/jupyter-node-widgets/wiki/Project-Ideas)
