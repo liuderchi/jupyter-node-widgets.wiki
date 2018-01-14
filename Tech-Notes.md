@@ -1,5 +1,3 @@
-## Misc Tech notes about Jupyter
-
 > NOTE: for more info please visit https://github.com/liuderchi/jupyter-node-widgets/projects/1
 
 
